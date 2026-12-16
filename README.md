@@ -4,7 +4,7 @@
 
 ## 📥 다운로드
 
-**[gagyebu.apk 받기](https://github.com/yungr8206/gagyebu-app/raw/main/gagyebu.apk)** (버전 1.5)
+**[gagyebu.apk 받기](https://github.com/yungr8206/gagyebu-app/raw/main/gagyebu.apk)** (버전 1.6)
 
 ## 설치
 
